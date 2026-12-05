@@ -117,5 +117,15 @@
 {"id":"CBj1QZTgQpI","lane":"ai","t":"Sam Altman: If AI companies treat the next four years like the last four, I think that'd be very bad","ch":"Futurelab Studios","sec":60,"date":"2026-12-02"},
 {"id":"C2LLUJSyKYs","lane":"ai","t":"Sam Altman: Is Anthropic's approach safe? I don't know, and they don't really know what we're doing","ch":"Futurelab Studios","sec":50,"date":"2026-11-30"},
 {"id":"TJdctKcWYd0","lane":"tech","t":"Why does my Samsung washer do this… Parker Burton explain","ch":"CarterPCs","sec":25,"date":"2026-12-02"},
-{"id":"L_Ttgr0CjAQ","lane":"health","t":"No Halloween Costumes At The Staff Meeting","ch":"Dr. Glaucomflecken","sec":62,"date":"2026-11-04"}
+{"id":"L_Ttgr0CjAQ","lane":"health","t":"No Halloween Costumes At The Staff Meeting","ch":"Dr. Glaucomflecken","sec":62,"date":"2026-11-04"},
+{"id":"mu1qFS6eleQ","lane":"act","t":"No Actuary Internship? Do These 3 Things","ch":"Etched Actuarial","sec":41,"date":"2026-12-03","idea":"No internship? Build an experience portfolio to show actuarial skills anyway."},
+{"id":"g-qGyGN9spU","lane":"health","t":"How To Ace Your Pediatrics Rotation","ch":"Dr. Glaucomflecken","sec":77,"date":"2026-12-04"},
+{"id":"L1bHVDSvnXM","lane":"ai","t":"3 Things That Go Wrong as Context Fills","ch":"Tech With Tim","sec":55,"date":"2026-12-03","idea":"A fuller context window costs more money, slows answers and makes the model less accurate."},
+{"id":"NELqONo863I","lane":"ai","t":"Why Scraping a Page Can Break Your AI","ch":"Tech With Tim","sec":50,"date":"2026-12-04","idea":"Grabbing a whole web page can cost hundreds of thousands of tokens when you only need the price."},
+{"id":"-Krky9VEBjw","lane":"ai","t":"Where should you run Claude Code? Terminal vs VS Code vs App","ch":"Luke Barousse","sec":141,"date":"2026-12-04"},
+{"id":"L9Cl5jnySnw","lane":"ai","t":"Claude Code VS Claude Chat","ch":"Luke Barousse","sec":169,"date":"2026-12-03","idea":"Both run the agent loop, but only Claude Code works on your computer for long projects."},
+{"id":"z154n4aT5bw","lane":"ai","t":"Agent Capability vs Permission","ch":"IBM Technology","sec":25,"date":"2026-12-02","idea":"A smart AI agent isn't automatically safe: keep what it can do separate from what it's allowed to do."},
+{"id":"NgYf2yESVQA","lane":"ai","t":"Terence Tao: I'm also actually quite horrified by the disruption","ch":"Futurelab Studios","sec":63,"date":"2026-12-05"},
+{"id":"9FTA4n8J1h4","lane":"tech","t":"Best way to get a PS5 that ISNT overpriced..","ch":"CarterPCs","sec":27,"date":"2026-12-05"},
+{"id":"3tjFCYHkrzA","lane":"sports","t":"The only one who could end the Patriots dynasty was themselves","ch":"Secret Base","sec":138,"date":"2026-12-04"}
 ]
